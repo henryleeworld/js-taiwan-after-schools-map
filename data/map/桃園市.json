@@ -1823,7 +1823,7 @@
             "type": "Feature",
             "properties": {
                 "code": "33200209130007",
-                "name": "私立坮大文理短期補習班南平分班",
+                "name": "私立慧智文理短期補習班",
                 "county": "桃園市",
                 "class": "文理類,外語類",
                 "students": "國中",
@@ -15668,7 +15668,7 @@
                 "name": "私立上韋語文文理短期補習班",
                 "county": "桃園市",
                 "class": "文理類,外語類",
-                "students": "國小,國中",
+                "students": "國中,國小",
                 "date_closed": ""
             },
             "geometry": {
@@ -20744,7 +20744,7 @@
                 "name": "私立有形有色文理技藝短期補習班",
                 "county": "桃園市",
                 "class": "文理類,外語類,美術、書法、攝影、美工設計、圍棋類",
-                "students": "國小,國中,小一至成人",
+                "students": "國中,國小,小一至成人",
                 "date_closed": ""
             },
             "geometry": {
@@ -25486,6 +25486,24 @@
                 "coordinates": [
                     121.292497,
                     25.04373
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "33202612030001",
+                "name": "私立易多文理短期補習班",
+                "county": "桃園市",
+                "class": "文理類,外語類",
+                "students": "國小國中,國中國小,國高中,國中高中,國小",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.284451,
+                    24.932961
                 ]
             }
         }

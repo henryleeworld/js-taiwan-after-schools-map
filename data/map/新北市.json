@@ -14171,10 +14171,10 @@
             "type": "Feature",
             "properties": {
                 "code": "21200606230001",
-                "name": "新華爾街美語文理短期補習班",
+                "name": "私立英喬技藝文理短期補習班",
                 "county": "新北市",
-                "class": "文理類,外語類",
-                "students": "國中,不限年齡",
+                "class": "文理類,外語類,美術、書法、攝影、美工設計、圍棋類",
+                "students": "不限年齡",
                 "date_closed": ""
             },
             "geometry": {
@@ -14747,9 +14747,9 @@
             "type": "Feature",
             "properties": {
                 "code": "21200609190005",
-                "name": "私立史丹力語文短期補習班",
+                "name": "私立佳喬技藝文理短期補習班",
                 "county": "新北市",
-                "class": "外語類",
+                "class": "文理類,美術、書法、攝影、美工設計、圍棋類",
                 "students": "不限年齡",
                 "date_closed": ""
             },
@@ -17746,24 +17746,6 @@
                 "coordinates": [
                     121.764484,
                     25.10028
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "code": "21200805120001",
-                "name": "鼎新電腦股份有限公司附設鼎新電腦短期補習班",
-                "county": "新北市",
-                "class": "資訊類",
-                "students": "其他,學齡前",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.544307,
-                    24.966132
                 ]
             }
         },
