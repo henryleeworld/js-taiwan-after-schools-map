@@ -14531,7 +14531,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21200608100003",
-                "name": "私立學昇文理語文短期補習班",
+                "name": "學昇文理語文短期補習班",
                 "county": "新北市",
                 "class": "文理類,外語類",
                 "students": "國中,國小",
@@ -15866,7 +15866,7 @@
                 "name": "私立鴻安語文文理短期補習班",
                 "county": "新北市",
                 "class": "外語類",
-                "students": "不限年齡,國中以上",
+                "students": "國中以上,不限年齡",
                 "date_closed": ""
             },
             "geometry": {
@@ -29942,7 +29942,7 @@
                 "name": "私立中信文理語文音樂短期補習班",
                 "county": "新北市",
                 "class": "文理類,外語類,音樂、舞蹈類",
-                "students": "國中,一般社會大眾(A班12人、B班13人),一般社會大眾",
+                "students": "一般社會大眾(A班12人、B班13人),一般社會大眾,國中",
                 "date_closed": ""
             },
             "geometry": {
@@ -43907,7 +43907,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21202205210001",
-                "name": "私立得翔文理技藝短期補習班",
+                "name": "得翔文理技藝短期補習班",
                 "county": "新北市",
                 "class": "文理類,資訊類",
                 "students": "不限年齡",
@@ -52702,6 +52702,24 @@
                 "coordinates": [
                     121.421893,
                     24.982452
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612040001",
+                "name": "私立牛津文理語文短期補習班大勇分校",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.455188,
+                    25.017043
                 ]
             }
         }
