@@ -4919,10 +4919,10 @@
             "type": "Feature",
             "properties": {
                 "code": "47200610260001",
-                "name": "私立大成文理短期補習班",
+                "name": "彰化縣私立大成文理技藝短期補習班",
                 "county": "彰化縣",
                 "class": "文理類",
-                "students": "國中",
+                "students": "學齡前,國小,國中",
                 "date_closed": ""
             },
             "geometry": {
@@ -6179,7 +6179,7 @@
             "type": "Feature",
             "properties": {
                 "code": "47200807300003",
-                "name": "私立育佳美語短期補習班",
+                "name": "彰化縣私立育佳文理短期補習班",
                 "county": "彰化縣",
                 "class": "外語類",
                 "students": "國小",
@@ -12191,10 +12191,10 @@
             "type": "Feature",
             "properties": {
                 "code": "47201906240001",
-                "name": "彰化縣私立小蜜蜂英文短期補習班",
+                "name": "彰化縣私立小蜜蜂文理短期補習班",
                 "county": "彰化縣",
                 "class": "外語類",
-                "students": "國小",
+                "students": "國小,國中",
                 "date_closed": ""
             },
             "geometry": {
@@ -17332,6 +17332,24 @@
                 "coordinates": [
                     120.548087,
                     24.090672
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "47202612070001",
+                "name": "彰化縣私立達鋒文理短期補習班",
+                "county": "彰化縣",
+                "class": "文理類",
+                "students": "國小",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.532795,
+                    23.996857
                 ]
             }
         }
