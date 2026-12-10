@@ -17068,24 +17068,6 @@
         {
             "type": "Feature",
             "properties": {
-                "code": "21200711300003",
-                "name": "高碩果文理短期補習班",
-                "county": "新北市",
-                "class": "文理類",
-                "students": "不限年齡",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.445122,
-                    25.011018
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "code": "21200712070002",
                 "name": "私立銘新文理短期補習班",
                 "county": "新北市",
@@ -37301,7 +37283,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21201904160002",
-                "name": "故事樹教育文創有限公司附設故事樹文理短期補習班",
+                "name": "故事樹教育文創有限公司附設私立故事樹文理技藝短期補習班",
                 "county": "新北市",
                 "class": "文理類,美術、書法、攝影、美工設計、圍棋類",
                 "students": "不限年齡",
@@ -37310,8 +37292,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    121.455178,
-                    25.059858
+                    121.44687,
+                    25.056794
                 ]
             }
         },
@@ -52720,6 +52702,42 @@
                 "coordinates": [
                     121.455188,
                     25.017043
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612080001",
+                "name": "私立叡運英文文理技藝短期補習班",
+                "county": "新北市",
+                "class": "文理類,美術、書法、攝影、美工設計、圍棋類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.461772,
+                    25.088267
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612090001",
+                "name": "私立時維文理短期補習班",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.361876,
+                    25.074457
                 ]
             }
         }

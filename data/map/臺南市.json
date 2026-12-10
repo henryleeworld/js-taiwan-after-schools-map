@@ -1066,24 +1066,6 @@
         {
             "type": "Feature",
             "properties": {
-                "code": "62200205172102",
-                "name": "臺南市私立多元文理短期補習班",
-                "county": "臺南市",
-                "class": "文理類",
-                "students": "國中",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.198421,
-                    23.02305
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "code": "62200205172109",
                 "name": "臺南市私立明功安順文理短期補習班",
                 "county": "臺南市",
@@ -24992,7 +24974,7 @@
                 "name": "臺南市私立府成文理短期補習班",
                 "county": "臺南市",
                 "class": "文理類",
-                "students": "國小,國中",
+                "students": "國中,國小",
                 "date_closed": ""
             },
             "geometry": {

@@ -18314,7 +18314,7 @@
                 "name": "私立興儒數學語文文理短期補習班市府分班",
                 "county": "桃園市",
                 "class": "文理類,外語類",
-                "students": "國小,高中,國中",
+                "students": "高中,國中,國小",
                 "date_closed": ""
             },
             "geometry": {
@@ -25442,7 +25442,7 @@
                 "name": "私立朵樂文理短期補習班",
                 "county": "桃園市",
                 "class": "文理類,外語類",
-                "students": "國中,國小,學齡前",
+                "students": "國小,學齡前,國中",
                 "date_closed": ""
             },
             "geometry": {
@@ -25504,6 +25504,24 @@
                 "coordinates": [
                     121.284451,
                     24.932961
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "33202612080001",
+                "name": "逗點國際教育事業股份有限公司附設私立逗點文理短期補習班升大分班",
+                "county": "桃園市",
+                "class": "文理類",
+                "students": "國中,高中",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.220505,
+                    25.022763
                 ]
             }
         }
