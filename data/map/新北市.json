@@ -36689,7 +36689,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21201811290002",
-                "name": "私立高點教育科技股份有限公司附設淡江高點文理短期補習班",
+                "name": "高點教育科技股份有限公司附設淡江高點文理短期補習班",
                 "county": "新北市",
                 "class": "文理類",
                 "students": "成人(18歲以上)",
@@ -52684,6 +52684,42 @@
                 "coordinates": [
                     121.361876,
                     25.074457
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612150001",
+                "name": "小光圈文教事業有限公司附設私立香柏樹學院英語文理短期補習班",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.379226,
+                    25.075444
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612150002",
+                "name": "私立揚昇貳文理短期補習班",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "國小、國中",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.425898,
+                    25.015308
                 ]
             }
         }
