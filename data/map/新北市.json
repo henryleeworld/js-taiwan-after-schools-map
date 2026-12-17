@@ -1049,7 +1049,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21200208022286",
-                "name": "私立正宗文理補習班",
+                "name": "正宗文理短期補習班",
                 "county": "新北市",
                 "class": "文理類,商類：珠算、心算、會計",
                 "students": "國中",
@@ -1733,7 +1733,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21200208022418",
-                "name": "私立貝林語文短期補習班",
+                "name": "貝林語文短期補習班",
                 "county": "新北市",
                 "class": "外語類,商類：珠算、心算、會計",
                 "students": "其他",
@@ -3598,24 +3598,6 @@
                 "coordinates": [
                     121.440927,
                     25.179857
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "code": "21200208022716",
-                "name": "私立地球村語文資訊有限公司附設數位地球村語文電腦短期補習班",
-                "county": "新北市",
-                "class": "外語類,資訊類",
-                "students": "國小、國中、高中、成人",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.447737,
-                    25.168438
                 ]
             }
         },
@@ -33290,7 +33272,7 @@
                 "name": "正鏵文理短期補習班",
                 "county": "新北市",
                 "class": "文理類",
-                "students": "不限年齡",
+                "students": "國小",
                 "date_closed": ""
             },
             "geometry": {
@@ -52720,6 +52702,24 @@
                 "coordinates": [
                     121.425898,
                     25.015308
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612160001",
+                "name": "聽爵股份有限公司附設私立聽爵技藝短期補習班",
+                "county": "新北市",
+                "class": "音樂、舞蹈類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.374758,
+                    25.078222
                 ]
             }
         }
