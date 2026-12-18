@@ -310,24 +310,6 @@
         {
             "type": "Feature",
             "properties": {
-                "code": "21200208020099",
-                "name": "國際地球村有限公司附設環球地球村語文短期補習班",
-                "county": "新北市",
-                "class": "外語類",
-                "students": "小學到成人",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.498845,
-                    25.062401
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "code": "21200208022105",
                 "name": "綺響音樂語文美術補習班",
                 "county": "新北市",
@@ -19805,7 +19787,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21200906150002",
-                "name": "私立何嘉仁文教事業股份有限公司附設成泰文理短期補習班",
+                "name": "何嘉仁文教事業股份有限公司附設成泰文理短期補習班",
                 "county": "新北市",
                 "class": "外語類",
                 "students": "不限年齡,6歲以上",
@@ -52618,24 +52600,6 @@
         {
             "type": "Feature",
             "properties": {
-                "code": "21202612040001",
-                "name": "私立牛津文理語文短期補習班大勇分校",
-                "county": "新北市",
-                "class": "文理類",
-                "students": "不限年齡",
-                "date_closed": ""
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.455188,
-                    25.017043
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "code": "21202612080001",
                 "name": "私立叡運英文文理技藝短期補習班",
                 "county": "新北市",
@@ -52720,6 +52684,24 @@
                 "coordinates": [
                     121.374758,
                     25.078222
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612170001",
+                "name": "私立牛津文理語文短期補習班大勇分校",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.455188,
+                    25.017043
                 ]
             }
         }
