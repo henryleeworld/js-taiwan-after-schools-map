@@ -1034,7 +1034,7 @@
                 "name": "正宗文理短期補習班",
                 "county": "新北市",
                 "class": "文理類,商類：珠算、心算、會計",
-                "students": "國中",
+                "students": "不限年齡",
                 "date_closed": ""
             },
             "geometry": {
@@ -19934,7 +19934,7 @@
                 "name": "私立杜克文理美語短期補習班",
                 "county": "新北市",
                 "class": "文理類,外語類",
-                "students": "其他,國中",
+                "students": "國中,其他",
                 "date_closed": ""
             },
             "geometry": {
@@ -21299,10 +21299,10 @@
             "type": "Feature",
             "properties": {
                 "code": "21201003040002",
-                "name": "私立彩虹國創藝美術短期補習班",
+                "name": "彩虹國創藝美術短期補習班",
                 "county": "新北市",
                 "class": "美術、書法、攝影、美工設計、圍棋類",
-                "students": "其他",
+                "students": "不限年齡",
                 "date_closed": ""
             },
             "geometry": {
@@ -22811,7 +22811,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21201010250005",
-                "name": "私立喬伊坊文理語文短期補習班",
+                "name": "喬伊坊文理語文短期補習班",
                 "county": "新北市",
                 "class": "文理類",
                 "students": "國中,國小",
@@ -26573,7 +26573,7 @@
             "type": "Feature",
             "properties": {
                 "code": "21201208250001",
-                "name": "私立大蘋果美語文理短期補習班",
+                "name": "大蘋果美語文理短期補習班",
                 "county": "新北市",
                 "class": "外語類",
                 "students": "國中國小,國中",
@@ -52702,6 +52702,24 @@
                 "coordinates": [
                     121.455188,
                     25.017043
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "21202612180001",
+                "name": "昱文文教有限公司附設私立昱文文理短期補習班",
+                "county": "新北市",
+                "class": "文理類",
+                "students": "不限年齡",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.378767,
+                    25.074094
                 ]
             }
         }
