@@ -30461,7 +30461,7 @@
             "type": "Feature",
             "properties": {
                 "code": "20201703140629",
-                "name": "臺北市私立張立文理短期補習班",
+                "name": "臺北市私立恆智教育文理短期補習班",
                 "county": "臺北市",
                 "class": "文理類",
                 "students": "國小",
@@ -47068,6 +47068,42 @@
                 "coordinates": [
                     121.532436,
                     25.016881
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "20202612210001",
+                "name": "臺北市私立雪莉的中文花園文理技藝短期補習班",
+                "county": "臺北市",
+                "class": "文理類,美術、書法、攝影、美工設計、圍棋類",
+                "students": "其他",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.527723,
+                    25.11421
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "20202612210002",
+                "name": "臺北市私立維中文理短期補習班央北分班",
+                "county": "臺北市",
+                "class": "文理類",
+                "students": "國中、高中",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.497782,
+                    25.135714
                 ]
             }
         }
