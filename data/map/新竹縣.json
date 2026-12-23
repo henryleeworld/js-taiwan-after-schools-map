@@ -1517,7 +1517,7 @@
             "type": "Feature",
             "properties": {
                 "code": "36200801170001",
-                "name": "私立和江文理短期補習班",
+                "name": "新竹縣私立和江文理短期補習班",
                 "county": "新竹縣",
                 "class": "文理類",
                 "students": "國中",
@@ -9394,6 +9394,24 @@
                 "coordinates": [
                     121.086013,
                     24.744734
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "code": "36202612220001",
+                "name": "新竹縣私立知也文理短期補習班",
+                "county": "新竹縣",
+                "class": "文理類",
+                "students": "高中,國中,學齡前,國小",
+                "date_closed": ""
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.015987,
+                    24.818499
                 ]
             }
         }
